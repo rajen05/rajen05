@@ -7,10 +7,13 @@
   <a href="https://discord.com/users/849998175036768316"><img src="./assets/contact-discord.svg" width="24%" alt="Discord" /></a>
 </p>
 
-<img src="./assets/activity.svg" width="100%" alt="My GitHub activity: contributions, streaks, repos and languages" />
+## Featured projects
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajen05/rajen05/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rajen05/rajen05/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/rajen05/rajen05/output/pacman-contribution-graph.svg">
-</picture>
+| Project | What it does | Built with |
+|---|---|---|
+| [**Fraud Detection**](https://github.com/rajen05/Ai-Powered-Fraud-Detection-System) | Detects credit card fraud on a dataset where only 0.17% of transactions are fraud. XGBoost reaches 0.88 PR-AUC and 85% recall, and a Streamlit app shows the precision/recall tradeoff live. | Python, XGBoost, scikit-learn, Streamlit |
+| [**FinSync**](https://github.com/rajen05/finsync-AI-powered-Portfolio-) · [live](https://finsync.rajenk.dev) | Stock and crypto portfolio tracker with live prices, P&L, an S&P 500 heatmap, price alerts and a Gemini-powered assistant. | React, TypeScript, Supabase |
+| [**Market Tracker**](https://github.com/rajen05/Daily-market-tracker) | Runs every morning on GitHub Actions, pulls prices for KLCI, USD/MYR, S&P 500, gold and Bitcoin, and updates returns, volatility and drawdown stats. | Python, pandas, GitHub Actions |
+| [**Resumired**](https://github.com/rajen05/Resumired) · [live](https://resumired.vercel.app) | ATS-friendly resume builder with an AI resume parser, five templates and PDF/Word export. | React, Tailwind CSS |
+
+<img src="./assets/activity.svg" width="100%" alt="My GitHub activity: contributions, streaks, repos and languages" />
